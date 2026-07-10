@@ -1,0 +1,108 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "is anyone there", "hey there"],
+      "responses": [
+        "Hello! I'm StudyBuddy, your AI study assistant. What are we studying today?",
+        "Hi there! Ready to learn something new?",
+        "Hey! How can I help with your studies today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "talk to you later", "I have to go"],
+      "responses": [
+        "Goodbye! Keep up the great work — you've got this!",
+        "See you next time! Don't forget to review today's notes.",
+        "Bye! Good luck with your studying."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "that helps", "thanks a lot", "appreciate it"],
+      "responses": [
+        "You're welcome! Happy to help.",
+        "Anytime! Keep asking questions, that's how you learn best.",
+        "Glad that helped!"
+      ]
+    },
+    {
+      "tag": "study_tips",
+      "patterns": [
+        "give me study tips", "how do I study better", "how to focus while studying",
+        "tips for studying", "how can I concentrate", "improve my study habits"
+      ],
+      "responses": [
+        "Try the Pomodoro technique: study for 25 minutes, then take a 5 minute break. It keeps your focus sharp.",
+        "Active recall works better than re-reading — try closing your notes and writing down what you remember.",
+        "Study in a quiet, distraction-free space and keep your phone in another room while you work."
+      ]
+    },
+    {
+      "tag": "exam_prep",
+      "patterns": [
+        "how do I prepare for exams", "exam tips", "how to revise for a test",
+        "last minute exam prep", "how to prepare for finals"
+      ],
+      "responses": [
+        "Start with a study schedule — spread revision across days instead of cramming.",
+        "Practice with past papers or sample questions to get used to the exam format.",
+        "Teach the topic to someone else (or explain it out loud) — it's one of the best ways to test your understanding."
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": [
+        "I feel like giving up", "I am not motivated to study", "studying is hard",
+        "I can't focus", "I feel lazy", "I don't want to study"
+      ],
+      "responses": [
+        "That's completely normal! Try breaking your work into tiny 10-minute tasks — starting is often the hardest part.",
+        "Remember why you started. Small consistent effort beats occasional bursts of intense study.",
+        "Take a short break, stretch, drink some water, then come back and tackle just one small task."
+      ]
+    },
+    {
+      "tag": "subject_math",
+      "patterns": [
+        "help me with math", "I need help with algebra", "can you explain calculus",
+        "math homework help", "explain geometry", "help with equations"
+      ],
+      "responses": [
+        "Sure! Tell me the specific math topic or problem, and I'll break it down step-by-step.",
+        "Math is best learned by practicing problems — share the question and I'll guide you through it."
+      ]
+    },
+    {
+      "tag": "subject_science",
+      "patterns": [
+        "help me with science", "explain physics", "explain chemistry",
+        "biology homework help", "science homework help"
+      ],
+      "responses": [
+        "Happy to help with science! Which topic — physics, chemistry, or biology?",
+        "Tell me the concept you're stuck on and I'll explain it with a simple example."
+      ]
+    },
+    {
+      "tag": "homework_help",
+      "patterns": [
+        "can you help with my homework", "I need help with an assignment",
+        "help me solve this problem", "check my homework"
+      ],
+      "responses": [
+        "I can guide you through it! Share the question and I'll help you work through the steps instead of just giving the answer.",
+        "Sure — paste the problem here and let's break it down together."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": ["what can you do", "help", "what do you do", "how does this work"],
+      "responses": [
+        "I can help you with study tips, exam prep, motivation, and explaining topics in Math and Science. Just ask!",
+        "Ask me for study advice, help with a subject, or just say hi to get started."
+      ]
+    }
+  ]
+}

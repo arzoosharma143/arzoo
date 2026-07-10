@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyBuddy — AI Study Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header class="app-header">
+      <div class="logo">
+        <span class="logo-icon">📘</span>
+        <div>
+          <h1>StudyBuddy</h1>
+          <p>Your AI Study Assistant</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="chat-window" id="chat-window">
+      <div class="message bot">
+        <div class="bubble">
+          Hi! I'm StudyBuddy 👋 Ask me for study tips, exam prep advice, or help with a subject like Math or Science.
+        </div>
+      </div>
+    </main>
+
+    <div class="quick-actions" id="quick-actions">
+      <button class="chip" data-text="Give me study tips">Study tips</button>
+      <button class="chip" data-text="How do I prepare for exams?">Exam prep</button>
+      <button class="chip" data-text="Help me with math">Math help</button>
+      <button class="chip" data-text="I feel like giving up">Motivation</button>
+    </div>
+
+    <form class="input-bar" id="chat-form">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Ask me anything about your studies..."
+        autocomplete="off"
+      />
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
